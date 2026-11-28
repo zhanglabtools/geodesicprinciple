@@ -1,0 +1,22 @@
+{
+  "architectures": [
+    "plain",
+    "resnet"
+  ],
+  "width": 1000,
+  "blocks": 5,
+  "epochs": 20,
+  "batch_size": 256,
+  "optimizer": "sgd",
+  "seed": 7,
+  "trajectory_per_class": 10,
+  "probe_per_class": 20,
+  "ot_samples": 512,
+  "device": "auto",
+  "download": true,
+  "data_root": "data",
+  "output": "runs/mnist",
+  "lr": 0.05,
+  "workers": 0,
+  "weight_decay": 0.0005
+}
