@@ -1,3 +1,5 @@
+# Geodesic principle
+
 This repository contains code accompanying our paper, **Deep Residual Networks Learn the Geodesic Curve in the Wasserstein Space**. It provides experiments on **MNIST**, **CIFAR-10**, and **ImageNet-1K** to investigate whether ResNets trained with weight decay approximate geodesics in Wasserstein space, using the **line-shape score (LSS)** and **optimal transport score (OTS)** to assess the geometry of intermediate feature trajectories.
 
 <br><br>
